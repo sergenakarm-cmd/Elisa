@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 25.2.7.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.5in 11in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { background: transparent }
+		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
+		pre.cjk { font-family: "Noto Sans Mono CJK SC", monospace; font-size: 10pt }
+		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre class="western">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Für Elisa 💖&lt;/title&gt;
+&lt;style&gt;
+body {
+  background: #fff0f5;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding-top: 100px;
+  overflow: hidden;
+}
+
+h1 {
+  color: #e55451;
+  font-size: 36px;
+}
+
+p {
+  font-size: 18px;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.yes {
+  background: #e55451;
+  color: white;
+}
+
+.no {
+  background: gray;
+  color: white;
+  margin-left: 20px;
+}
+
+/* Hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: #ff4d6d;
+  font-size: 20px;
+  animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* Confetti */
+.confetti {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: red;
+  top: -10px;
+  animation: fall 3s linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(100vh) rotate(360deg); }
+}
+&lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;h1&gt;Elisa, willst du mein Valentine sein? 💖&lt;/h1&gt;
+&lt;p&gt;Du bist meine beste Entscheidung und mein schönstes Abenteuer.&lt;/p&gt;
+
+&lt;button class=&quot;yes&quot; onclick=&quot;showConfetti()&quot;&gt;JA 😍&lt;/button&gt;
+&lt;button class=&quot;no&quot; onclick=&quot;alert('Diese Antwort gilt nicht 😏')&quot;&gt;NEIN 🙃&lt;/button&gt;
+
+&lt;script&gt;
+// Flying hearts
+setInterval(() =&gt; {
+  const heart = document.createElement(&quot;div&quot;);
+  heart.className = &quot;heart&quot;;
+  heart.innerHTML = &quot;💖&quot;;
+  heart.style.left = Math.random() * 100 + &quot;vw&quot;;
+  heart.style.fontSize = (10 + Math.random() * 20) + &quot;px&quot;;
+  document.body.appendChild(heart);
+  setTimeout(() =&gt; heart.remove(), 6000);
+}, 500);
+
+// Confetti function
+function showConfetti() {
+  alert(&quot;YESSS 😍 Ich liebe dich!&quot;);
+
+  for (let i = 0; i &lt; 150; i++) {
+    const conf = document.createElement(&quot;div&quot;);
+    conf.className = &quot;confetti&quot;;
+    conf.style.left = Math.random() * 100 + &quot;vw&quot;;
+    conf.style.background = [&quot;red&quot;,&quot;pink&quot;,&quot;yellow&quot;,&quot;white&quot;][Math.floor(Math.random()*4)];
+    conf.style.animationDuration = (2 + Math.random()*3) + &quot;s&quot;;
+    document.body.appendChild(conf);
+    setTimeout(() =&gt; conf.remove(), 5000);
+  }
+}
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
